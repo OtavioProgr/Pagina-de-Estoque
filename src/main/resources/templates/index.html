@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- isso aqui e coisa do thymeleaf, assim eu posso usar -->
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Estoque</title>
+    <link rel="stylesheet" th:ref="@{/css/style.css}">
+</head>
+<body>
+    
+    <h1 th:text="${mensagem}"></h1>
+
+    <button id="btnAlerta">Clique aqui</button>
+
+    <script th:src="@{/js/script.js}"></script>
+    
+</body>
+</html>
